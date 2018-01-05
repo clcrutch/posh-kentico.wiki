@@ -1,0 +1,95 @@
+---
+external help file: posh-kentico.dll-Help.xml
+Module Name: posh-kentico
+online version:
+schema: 2.0.0
+---
+
+# New-CMSWebPartCategory
+
+## SYNOPSIS
+Creates a new web part category.
+
+## SYNTAX
+
+```
+New-CMSWebPartCategory [[-DisplayName] <String>] [-Path] <String> [-ImagePath <String>] [<CommonParameters>]
+```
+
+## DESCRIPTION
+Creates a new web part category based off of the provided input.
+
+This cmdlet returns the newly created web part category.
+
+## EXAMPLES
+
+### EXAMPLE 1
+```
+New-CMSWebPartCategory -Path /Test/Test1
+```
+
+### EXAMPLE 2
+```
+New-CMSWebPartCategory -Path /Test/Test1 -DisplayName "My Test Category"
+```
+
+## PARAMETERS
+
+### -DisplayName
+The display name for the newly created web part category.
+
+If null, then the name portion of the path is used for the display name.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Path
+The path to create the new web part category at.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: 0
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ImagePath
+{{Fill ImagePath Description}}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases: IconPath
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### CommonParameters
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
+For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+
+## INPUTS
+
+## OUTPUTS
+
+## NOTES
+
+## RELATED LINKS
