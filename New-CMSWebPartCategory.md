@@ -13,7 +13,8 @@ Creates a new web part category.
 ## SYNTAX
 
 ```
-New-CMSWebPartCategory [[-DisplayName] <String>] [-Path] <String> [-ImagePath <String>] [<CommonParameters>]
+New-CMSWebPartCategory [[-DisplayName] <String>] [-Path] <String> [-ImagePath <String>] [-PassThru]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -78,6 +79,19 @@ Aliases: IconPath
 Required: False
 Position: Named
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -PassThru
+Tell the cmdlet to return the newly created web part category.```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
